@@ -1,0 +1,37 @@
+name: ✨ Feature
+description: Sugira uma funcionalidade ou melhoria
+title: "✨ [Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 😤 Qual problema queremos resolver?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 💡 Como imaginamos a solução?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: ✅ Critérios de aceite
+      placeholder: |
+        - [ ] Dado..., quando..., então...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 🔀 Alternativas consideradas
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 📊 Prioridade
+      options:
+        - 🟢 Baixa
+        - 🟡 Média
+        - 🔴 Alta

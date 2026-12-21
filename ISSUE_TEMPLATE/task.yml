@@ -1,0 +1,25 @@
+name: 🧹 Tarefa
+description: Trabalho técnico, manutenção ou dívida técnica
+title: "🧹 [Task]: "
+labels: ["task"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 🎯 Objetivo
+    validations:
+      required: true
+  - type: textarea
+    id: todo
+    attributes:
+      label: 📋 O que precisa ser feito?
+      placeholder: |
+        - [ ] Item 1
+        - [ ] Item 2
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 🔗 Contexto e links
+      description: ADRs, issues relacionadas, documentos.

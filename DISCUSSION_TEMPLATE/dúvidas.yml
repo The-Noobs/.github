@@ -1,0 +1,41 @@
+title: "[Dúvida] "
+labels: ["dúvida"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use esta categoria para entender o que já existe.
+        Se a resposta não estiver documentada em lugar nenhum, a thread vira um PR de documentação.
+        Bug ou erro de código vai como issue no repositório do serviço.
+
+  - type: textarea
+    id: duvida
+    attributes:
+      label: Dúvida
+      description: O que você precisa entender.
+    validations:
+      required: true
+
+  - type: textarea
+    id: verificado
+    attributes:
+      label: O que você já verificou
+      description: Onde procurou (README, handbook, ADRs, código) e o que encontrou.
+    validations:
+      required: false
+
+  - type: input
+    id: impacto
+    attributes:
+      label: O que depende da resposta
+      description: O que você está construindo ou decidindo que depende disso.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: seguranca
+    attributes:
+      label: Segurança
+      options:
+        - label: Não há segredo, credencial ou dado de cliente nesta thread.
+          required: true

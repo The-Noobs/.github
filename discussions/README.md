@@ -17,7 +17,7 @@ A fronteira é nítida: resultado, debate, pergunta. Ideia crua vai em 🧭 Prop
 
 ## 📄 Formulários
 
-Os formulários ficam em [`DISCUSSION_TEMPLATE/`](../DISCUSSION_TEMPLATE) e valem para todo repositório sem formulário próprio. O GitHub casa o formulário com a categoria pelo **nome do arquivo igual ao slug**, com acento:
+Os formulários ficam em [`DISCUSSION_TEMPLATE/`](../.github/DISCUSSION_TEMPLATE) e valem para todo repositório sem formulário próprio. O GitHub casa o formulário com a categoria pelo **nome do arquivo igual ao slug**, com acento:
 
 | Arquivo | Categoria |
 | --- | --- |

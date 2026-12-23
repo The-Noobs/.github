@@ -1,41 +1,51 @@
-title: "[Dúvida] "
+title: "❓ [Dúvida]: "
 labels: ["dúvida"]
 body:
   - type: markdown
     attributes:
       value: |
+        ## ❓ Dúvida
         Use esta categoria para entender o que já existe.
         Se a resposta não estiver documentada em lugar nenhum, a thread vira um PR de documentação.
-        Bug ou erro de código vai como issue no repositório do serviço.
+
+        > [!NOTE]
+        > 🐛 Bug ou erro de código vai como issue no repositório do serviço.
 
   - type: textarea
     id: duvida
     attributes:
-      label: Dúvida
+      label: 🤔 Dúvida
       description: O que você precisa entender.
+      placeholder: Por que... ? Onde isso encaixa... ?
     validations:
       required: true
 
   - type: textarea
     id: verificado
     attributes:
-      label: O que você já verificou
+      label: 🔎 O que você já verificou
       description: Onde procurou (README, handbook, ADRs, código) e o que encontrou.
+      placeholder: |
+        - [ ] README
+        - [ ] Handbook
+        - [ ] ADRs
+        - [ ] Código
     validations:
       required: false
 
   - type: input
     id: impacto
     attributes:
-      label: O que depende da resposta
+      label: 🎯 O que depende da resposta
       description: O que você está construindo ou decidindo que depende disso.
+      placeholder: "Ex.: a migração do serviço X"
     validations:
       required: false
 
   - type: checkboxes
     id: seguranca
     attributes:
-      label: Segurança
+      label: 🔒 Segurança
       options:
         - label: Não há segredo, credencial ou dado de cliente nesta thread.
           required: true

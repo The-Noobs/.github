@@ -30,10 +30,10 @@ Avisos não tem formulário: só maintainers postam.
 
 | Categoria | Prefixo do título | Label |
 | --- | --- | --- |
-| Propostas de mudança | `[Proposta] ` | `proposta` |
-| Dúvidas | `[Dúvida] ` | `dúvida` |
+| Propostas de mudança | `🧭 [Proposta]: ` | `proposta` |
+| Dúvidas | `❓ [Dúvida]: ` | `dúvida` |
 
-O título descreve o assunto, não a conclusão: `[Proposta] Como versionar o contrato da API de pagamentos`.
+O título descreve o assunto, não a conclusão: `🧭 [Proposta]: Como versionar o contrato da API de pagamentos`.
 
 ## ✅ Regras de toda thread
 

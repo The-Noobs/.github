@@ -1,69 +1,83 @@
-title: "[Proposta] "
+title: "🧭 [Proposta]: "
 labels: ["proposta"]
 body:
   - type: markdown
     attributes:
       value: |
+        ## 🧭 Proposta de mudança
         Use esta categoria para propor uma mudança que afeta mais do que você.
         Traga o **problema** e as **opções**, não a solução já escolhida.
         Quando a discussão convergir, ela vira um PR ou um ADR com link para esta thread.
 
+        > [!TIP]
+        > 🎯 Problema primeiro, 🔀 pelo menos duas opções reais, ↩ custo de reverter, 👥 quem é afetado.
+
   - type: textarea
     id: problema
     attributes:
-      label: Problema
+      label: 😤 Problema
       description: O que está acontecendo e por que exige decisão agora. Descreva a situação atual e o que quebra se nada mudar.
+      placeholder: |
+        - Hoje: ...
+        - O que dói: ...
+        - Se nada mudar: ...
     validations:
       required: true
 
   - type: textarea
     id: opcoes
     attributes:
-      label: Opções consideradas
+      label: 🔀 Opções consideradas
       description: Pelo menos duas, cada uma com o que joga a favor e o que joga contra. Inclua as que você já descartou e por quê.
       placeholder: |
-        **Opção A —**
-        - A favor:
-        - Contra:
+        **🅰️ Opção A —**
+        - 👍 A favor:
+        - 👎 Contra:
 
-        **Opção B —**
-        - A favor:
-        - Contra:
+        **🅱️ Opção B —**
+        - 👍 A favor:
+        - 👎 Contra:
+
+        **🗑 Descartadas (e por quê):**
     validations:
       required: true
 
   - type: textarea
     id: inclinacao
     attributes:
-      label: Sua inclinação
+      label: 🧠 Sua inclinação
       description: Para onde você pende hoje e o que te faria mudar de ideia.
+      placeholder: |
+        - Hoje pendo para: ...
+        - Mudaria de ideia se: ...
     validations:
       required: false
 
   - type: input
     id: afetados
     attributes:
-      label: Repositórios e pessoas afetadas
+      label: 👥 Repositórios e pessoas afetadas
       description: Quem mantém o que é afetado e precisa participar para a decisão ser válida.
+      placeholder: "Ex.: repo-a (@fulano), repo-b (@ciclana)"
     validations:
       required: true
 
   - type: dropdown
     id: reversibilidade
     attributes:
-      label: Reversibilidade
+      label: ↩ Reversibilidade
       description: Quanto custa desfazer a mudança depois de feita.
       options:
-        - Barata (dias, sem migração de dados)
-        - Média (semanas, com migração)
-        - Cara (meses, ou irreversível)
+        - 🟢 Barata (dias, sem migração de dados)
+        - 🟡 Média (semanas, com migração)
+        - 🔴 Cara (meses, ou irreversível)
     validations:
       required: true
 
   - type: checkboxes
     id: seguranca
     attributes:
-      label: Segurança
+      label: 🔒 Segurança
       options:
         - label: Não há segredo, credencial ou dado de cliente nesta thread.
           required: true
